@@ -1,5 +1,5 @@
 ---
-title: " fleksjob"
+title: "fleksjob"
 description: "få hjælp til at skabe overblik over din sag om fleksjob."
 order: 1
 draft: false
